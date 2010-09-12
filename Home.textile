@@ -1,1 +1,1 @@
-Please see the official timeago home page: http://timeago.yarp.com/
+Please see the official timeago home page: "http://timeago.yarp.com/":http://timeago.yarp.com/
