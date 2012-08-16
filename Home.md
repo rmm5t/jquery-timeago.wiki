@@ -1,1 +1,1 @@
-[Sites that use Timeago](wiki/Sites-that-use-Timeago)
+### [Sites that use Timeago](wiki/Sites-that-use-Timeago)
