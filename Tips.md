@@ -1,6 +1,6 @@
 This is how I implement timeago in my js code:
 
-function activate_timeago()
+`function activate_timeago()
 {
 	$('.timeago').each(function()
         {
@@ -11,6 +11,6 @@ function activate_timeago()
 		}
 	});
 	setTimeout(activate_timeago, 60000);
-}
+}`
 
 This iterates through every element with the timeago class and checks if it has timeago activated, if it doesn't it activates it. This checks ensures that it is not activated multiple times on the same element which can slow things down.
