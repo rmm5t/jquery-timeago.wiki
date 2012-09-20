@@ -1,1 +1,2 @@
 ### [Sites that use Timeago](wiki/Sites-that-use-Timeago)
+### [Tips](wiki/Tips)
