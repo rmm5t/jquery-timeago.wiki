@@ -1,6 +1,6 @@
 This is how I implement timeago in my js code:
-`
-`function activate_timeago()
+
+function activate_timeago()
 {
 	$('.timeago').each(function()
         {
