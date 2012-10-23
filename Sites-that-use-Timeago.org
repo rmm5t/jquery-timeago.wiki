@@ -9,3 +9,4 @@
 |[[http://i.imgur.com/LCnMZ.png]]|[[http://radnation.com/][Radnation]]|Share stuff among infinite channels and meet new people.|
 |[[http://lankahq.net/img/css/lankahq.png]]|[[http://lankahq.net/][LankaHQ]]|The best place to watch Sri Lankan Videos, Sinhala Teledramas, Movies and News.|
 |[[http://i.imgur.com/uHlsg.gif]]|[[http://getsore.com/?ref=timeago][Get Sore]]|Keeps track of your workouts. Uses jquery.timeago to show how long it's been since past workouts.|
+|[[http://i.imgur.com/IsJhL.png]]|[[http://www.dingg.it/][Dingg.it]]|Dingg.it it's a lot of games with a single account!|
