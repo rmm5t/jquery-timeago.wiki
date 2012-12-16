@@ -11,3 +11,4 @@
 |[[http://i.imgur.com/IsJhL.png]]|[[http://www.dingg.it/][Dingg.it]]|Dingg.it it's a lot of games with a single account!|
 |[[http://www.crunchbase.com/assets/images/resized/0011/9245/119245v2-max-250x250.png]]|[[http://ubxd.io/][Unboxed Blog]]|A Ruby on Rails and Agile blog written by the developers of Unboxed Consulting|
 |[[http://gsick.com/media/img/rad.png]]|[[http:/gsick.com/][Gsick]]|do stuff|
+|[[http://img35.imageshack.us/img35/8128/logosqd.png]]|[[http:/azuvideo.de][AzuVideo]]|YouTube-based Video Recommendation System for German professions|
