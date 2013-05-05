@@ -19,4 +19,4 @@
 |[[http://mosaically.com/images/mosaically-beta-logo.png]]|[[http://mosaically.com][Mosaically]]|Lets you make photo mosaic pictures for free
 |[[http://img802.imageshack.us/img802/2300/logoet.png]]|[[http://learnsomething.com][Learnsomething]]|eLearning solutions for retailers and associations. The Learner Community platform uses timeago to help learners see how long it has been since they last accessed their training materials.
 |[[http://img90.imageshack.us/img90/3192/logolyv.png]]|[[http://www.alio.lt][Alio.lt]]|Nemokami skelbimai - alio.lt
-|[[http://cdn-subins.hp.af.cm/images/logo.png]]|[[http://fd-subins.hp.af.cm][Alio.lt]]|A simple social network created as a hobby.
+|[[http://cdn-subins.hp.af.cm/images/logo.png]]|[[http://fd-subins.hp.af.cm][Subins Friendshood]]|A simple social network created as a hobby.
