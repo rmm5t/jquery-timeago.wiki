@@ -1,16 +1,16 @@
 This is how I implement timeago in my js code:
 
-function activate_timeago()
-{
-	$('.timeago').each(function()
+    function activate_timeago()
+    {
+        $('.timeago').each(function()
         {
-		var $this = $(this);
-		if ($this.data('active')!='yes')
+            var $this = $(this);
+            if ($this.data('active')!='yes')
                 {
-			$this.timeago().data('active','yes');    
-		}
-	});
-	setTimeout(activate_timeago, 60000);
-}
+                    $this.timeago().data('active','yes');
+                }
+        });
+        setTimeout(activate_timeago, 60000);
+    }
 
 This iterates through every element with the timeago class and checks if it has timeago activated, if it doesn't it activates it. This check ensures that it is not activated multiple times on the same element which can slow things down.
