@@ -1,4 +1,5 @@
 |Logo|Site|Description|
+|[[http://social.binu.com/images/logo-login.png]]|[[http://social.binu.com][binu]]| Using this utility in chat and news feed |
 |[[http://i.imgur.com/Zaurn8f.png]]|[[http://tugatech.com.pt][TugaTech]]|TugaTech - Fórum de Tecnologia e Informática
 |[[http://i.imgur.com/cshmNju.png]]|[[http://twishort.com/][Twishort]]|Tweet more than 140 characters on Twitter. We use timeago on our post dates. Thanks!|
 |[[https://img.skitch.com/20120816-nk8pnpfwhechfh3bqki8nwia6d.png]]|[[http://arstechnica.com/][Ars Technica]]|Original news and reviews, analysis of tech trends, and expert advice on the most fundamental aspects of tech and the many ways it's helping us enjoy our world.|
