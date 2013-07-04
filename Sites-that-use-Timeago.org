@@ -1,5 +1,5 @@
 |Logo|Site|Description|
-|[[https://github.com/diaspora/diaspora/blob/develop/app/assets/images/branding/asterisk.png]]|[[http://diasporafoundation.org][Diaspora*]]| Free, decentralized and privacy respectful social network where you are in control |
+|[[https://raw.github.com/diaspora/diaspora/develop/app/assets/images/branding/asterisk.png]]|[[http://diasporafoundation.org][Diaspora*]]| Free, decentralized and privacy respectful social network where you are in control |
 |[[http://social.binu.com/images/logo-login.png]]|[[http://social.binu.com][binu]]| Social networking software for basic java phones. Using this utility in chat and news feed |
 |[[http://i.imgur.com/Zaurn8f.png]]|[[http://tugatech.com.pt][TugaTech]]|TugaTech - Fórum de Tecnologia e Informática
 |[[http://i.imgur.com/cshmNju.png]]|[[http://twishort.com/][Twishort]]|Tweet more than 140 characters on Twitter. We use timeago on our post dates. Thanks!|
