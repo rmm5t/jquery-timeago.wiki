@@ -24,3 +24,4 @@
 |[[http://img802.imageshack.us/img802/2300/logoet.png]]|[[http://learnsomething.com][Learnsomething]]|eLearning solutions for retailers and associations. The Learner Community platform uses timeago to help learners see how long it has been since they last accessed their training materials.
 |[[http://img90.imageshack.us/img90/3192/logolyv.png]]|[[http://www.alio.lt][Alio.lt]]|Nemokami skelbimai - alio.lt|
 | [[http://moeamine.com/images/Mohamed-Amine-Bouhouche.jpg]] | [[http://moeamine.com][MoeAmine]] | Personal website of Mohamed Amine Bouhouche. I use timeago in my category pages.|
+| [http://auxotic.com/assets/Auxotic-Logo-Header.png]] | [[http://auxotic.com][AUxotic]] | Auxotic is an online car community with a twitter like feed of cars. We use timeago on the feed on the home page. |
