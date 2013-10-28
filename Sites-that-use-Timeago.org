@@ -28,3 +28,4 @@
 | [[http://auxotic.com/assets/Auxotic-Logo-Header.png]] | [[http://auxotic.com][AUxotic]] | Auxotic is an online car community with a twitter like feed of cars. We use timeago on the feed on the home page. |
 |[[http://www.infop7.org/views/static/images/logo32transp.png]]|[[http://infop7.org][IP7]]|Paris Diderot (France) CS students association|
 |[[http://i.imgur.com/noJKsyY.png]]|[[http://lividtech.com/][Livid Tech]]|A place for people who love video games and enjoy tinkering with computers.|
+|[[http://i.imgur.com/nlZN1Tf.jpg]]|[[http://elliottback.com/books/][Elliott Back]]|Collecting my goodreads book reviews, turning timestamps into human friendly.|
