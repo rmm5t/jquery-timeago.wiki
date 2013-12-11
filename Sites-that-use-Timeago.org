@@ -29,3 +29,4 @@
 |[[http://www.infop7.org/views/static/images/logo32transp.png]]|[[http://infop7.org][IP7]]|Paris Diderot (France) CS students association|
 |[[http://i.imgur.com/noJKsyY.png]]|[[http://lividtech.com/][Livid Tech]]|A place for people who love video games and enjoy tinkering with computers.|
 |[[http://i.imgur.com/nlZN1Tf.jpg]]|[[http://elliottback.com/books/][Elliott Back]]|Collecting my goodreads book reviews, turning timestamps into human friendly.|
+|[[http://frontpage.tiddlyspace.com/bags/frontpage_public/tiddlers/shinyspace.png]]|[[http://tapas.tiddlyspace.com/][Tapas]]|A personal dashboard for TiddlySpace, showing recently created or modified content from users you follow and across the whole of TiddlySpace.|
