@@ -1,4 +1,5 @@
 |Logo|Site|Description|
+|[[http://whosgotwhat.info/_/img/cloud.png]]|[[http://whosgotwhat.info]]|An anonymous webapp for coordinating lists within a group.|
 |[[https://ragebarrel.s3.amazonaws.com/logo_ragebarrel.png]]|[[http://app.ragebarrel.net][ragebarrel.net]]| Social gaming community built on the Laravel 4 framework. Uses Timeago for all time stamps |
 |[[https://raw.github.com/diaspora/diaspora/develop/app/assets/images/branding/asterisk.png]]|[[http://diasporafoundation.org][Diaspora*]]| Free, decentralized and privacy respectful social network where you are in control |
 |[[http://social.binu.com/images/logo-login.png]]|[[http://social.binu.com][binu]]| Social networking software for basic java phones. Using this utility in chat and news feed |
