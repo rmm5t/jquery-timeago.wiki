@@ -1,5 +1,5 @@
 |Logo|Site|Description|
-|[[http://dogweather.files.wordpress.com/2014/01/500-titled.png?w=830]]|[[http://think200.com]]|RSpec in the Cloud: Test your web apps the way you write them|
+|[[http://dogweather.files.wordpress.com/2014/01/500-titled.png]]|[[http://think200.com]]|RSpec in the Cloud: Test your web apps the way you write them|
 |[[https://fbcdn-photos-f-a.akamaihd.net/hphotos-ak-prn1/t39.2081/p128x128/851550_576267899118337_264509909_n.png]]|[[http://fbcho.herokuapp.com]]|Timeago has been translated into Korean for my Facebook webapp! Thanks!|
 |[[http://whosgotwhat.info/_/img/cloud.png]]|[[http://whosgotwhat.info]]|An anonymous webapp for coordinating lists within a group.|
 |[[https://ragebarrel.s3.amazonaws.com/logo_ragebarrel.png]]|[[http://app.ragebarrel.net][ragebarrel.net]]| Social gaming community built on the Laravel 4 framework. Uses Timeago for all time stamps |
