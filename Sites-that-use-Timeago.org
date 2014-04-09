@@ -1,4 +1,5 @@
 |Logo|Site|Description|
+|[[http://oaeproject.org/images/OAELogo.jpg]]|[[http://oaeproject.org/]]|The Open Academic Environment is a powerful new way for students and faculty to create knowledge, collaborate and connect with the world.
 |[[https://scontent-a-ord.xx.fbcdn.net/hphotos-frc1/t1.0-9/1972438_1576159919275768_1381210386_n.png]]|[[http://reddichat.com]]|ReddiChat: Chat with redditors!|
 |[[http://dogweather.files.wordpress.com/2014/01/500-titled.png]]|[[http://think200.com]]|RSpec in the Cloud: Test your web apps the way you write them|
 |[[https://fbcdn-photos-f-a.akamaihd.net/hphotos-ak-prn1/t39.2081/p128x128/851550_576267899118337_264509909_n.png]]|[[http://fbcho.herokuapp.com]]|Timeago has been translated into Korean for my Facebook webapp! Thanks!|
