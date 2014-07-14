@@ -1,5 +1,6 @@
 |Logo|Site|Description|
 |[[http://d4ak9mkn66noy.cloudfront.net/assets/static/logo/ramen-logo-152x152-touch.png]]|[[http://ramenapp.net]]|Share your ideas and learn from your peers.|
+|[[http://www.statcentric.com/images/logo.png]]|[[http://www.statcentric.com]]|Real Time Web Analytics, Live Chat, Visitor Surveys, and Uptime Monitoring.|
 |[[http://cdnpods.airingpods.com/logo-128-tiny.png]]|[[http://www.airingpods.com]]|Discover and enjoy great audio podcasts - category, search and one click listening.|
 |[[https://cloud.sagemath.com/favicon-128.png]]|[[https://cloud.sagemath.com]]|A collaborative cloud computing platform designed for computational mathematics using Latex, IPython Notebooks and Sage Worksheets.|
 |[[http://oaeproject.org/images/OAELogo.jpg]]|[[http://oaeproject.org/]]|The Open Academic Environment is a powerful new way for students and faculty to create knowledge, collaborate and connect with the world.
