@@ -43,3 +43,4 @@
 |[[https://s3.amazonaws.com/photos.angel.co/startups/i/190571-c40d593b0e22cb456a53dd86fd0122c2-medium_jpg.jpg]]|[[https://tenantify.com][Tenantify]]|Verify tenant employment and income at scale|
 |[[http://www.trainingblog.com/img/fb_logo4.png]]|[[https://www.trainingblog.com][Trainingblog.com]]|Get detailed insights on your trainings and share it with friends. Supports Powerlifting, Weightlifting, Crossfit, Cardio and Strongman.|
 |[[http://muckrack.com/static/images/logos/muckrack-logo.png]]|[[https://www.muckrack.com][Muck Rack]]|Making journalists, PR pros and marketers more successful.|
+|[[http://ameobea.me/resources/logo_25.png]]|[[http://ameobea.me/osutrack/][osu!track]]|User statistics and hiscore tracker for the rhythm game osu!.|
