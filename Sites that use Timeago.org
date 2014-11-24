@@ -47,4 +47,4 @@
 |[[http://ameobea.me/resources/logo_25.png]]|[[http://ameobea.me/osutrack/][osu!track]]|User statistics and hiscore tracker for the rhythm game osu!.|
 |[[http://felkerdigitalmedia.com/gltn/images/gltn_f.png]]|[[http://felkerdigitalmedia.com/gltn][Gltn]]|OS Word Processor for the web|
 |[[http://i.imgur.com/X6Ymyf8.png]]|[[http://getaplan.sitforsat.com][Get A Plan for SAT]]|Get a customized Plan for SAT prep test|
-|[[https://d109xy6iaid5jh.cloudfront.net/wp-content/uploads/grenadine-event-planner-hires2.png]]|[[http://events.grenadine.co]]|A cloud-based system to help you plan complex events and conferences|
+|[[https://d109xy6iaid5jh.cloudfront.net/wp-content/uploads/grenadine-event-planner-hires2.png]]|[[http://events.grenadine.co][Grenadine Event Planner]]|A cloud-based system to help you plan complex events and conferences|
