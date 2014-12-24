@@ -48,4 +48,4 @@
 |[[http://felkerdigitalmedia.com/gltn/images/gltn_f.png]]|[[http://felkerdigitalmedia.com/gltn][Gltn]]|OS Word Processor for the web|
 |[[http://i.imgur.com/X6Ymyf8.png]]|[[http://getaplan.sitforsat.com][Get A Plan for SAT]]|Get a customized Plan for SAT prep test|
 |[[https://d109xy6iaid5jh.cloudfront.net/wp-content/uploads/grenadine-event-planner-hires2.png]]|[[http://events.grenadine.co][Grenadine Event Planner]]|A cloud-based system to help you plan complex events and conferences|
-|[[http://infinicraft.net/images/logo.png]]|[[http://infinicraft.net][Infinicraft Minecraft Server Network]]|Used to calculate how much time has passed between a players last join.|
+|[[http://pre.infinicraft.net/images/logo.png]]|[[http://infinicraft.net][Infinicraft Minecraft Server Network]]|Used to calculate how much time has passed between a players last join.|
