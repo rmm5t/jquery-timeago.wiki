@@ -1,5 +1,5 @@
 |Logo|Site|Description|
-|[[http://www.connectsn.com/logo.png]]|[[https://www.connectsn.com][Github Status]]|A new social network.|
+|[[http://www.connectsn.com/logo.png]]|[[https://www.connectsn.com][ConnectSN]]|A new social network.|
 |[[http://status.github.com/images/logo-good.png]]|[[http://status.github.com][Github Status]]|Status page for Github services.|
 |[[http://www.saathisearch.com/res/logo_black2.png]]|[[http://www.saathisearch.com]]|Free Online MatchMaking Service.|
 |[[http://d4ak9mkn66noy.cloudfront.net/assets/static/logo/ramen-logo-152x152-touch.png]]|[[http://ramenapp.net]]|Share your ideas and learn from your peers.|
