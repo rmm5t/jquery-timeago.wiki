@@ -1,4 +1,4 @@
-This is how I implement timeago in my js code:
+This is how I implement timeago in my JavaScript code:
 
     function activate_timeago()
     {
@@ -13,4 +13,4 @@ This is how I implement timeago in my js code:
         setTimeout(activate_timeago, 60000);
     }
 
-This iterates through every element with the timeago class and checks if it has timeago activated, if it doesn't it activates it. This check ensures that it is not activated multiple times on the same element which can slow things down.
+This iterates through every element with the timeago class and checks if it has timeago activated. If it doesn't, it activates it. This check ensures that it is not activated multiple times on the same element, which can slow things down.
