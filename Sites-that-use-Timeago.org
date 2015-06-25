@@ -16,7 +16,7 @@
 |[[http://social.binu.com/images/logo-login.png]]|[[http://social.binu.com][binu]]| Social networking software for basic java phones. Using this utility in chat and news feed |
 |[[http://i.imgur.com/Zaurn8f.png]]|[[http://tugatech.com.pt][TugaTech]]|TugaTech - Fórum de Tecnologia e Informática
 |[[http://i.imgur.com/cshmNju.png]]|[[http://twishort.com/][Twishort]]|Tweet more than 140 characters on Twitter. We use timeago on our post dates. Thanks!|
-|[[https://img.skitch.com/20120816-nk8pnpfwhechfh3bqki8nwia6d.png]]|[[http://arstechnica.com/][Ars Technica]]|Original news and reviews, analysis of tech trends, and expert advice on the most fundamental aspects of tech and the many ways it's helping us enjoy our world.|
+|[[http://deepfreeze.it/img/j_logos/logo_ars_technica.png]]|[[http://arstechnica.com/][Ars Technica]]|Original news and reviews, analysis of tech trends, and expert advice on the most fundamental aspects of tech and the many ways it's helping us enjoy our world.|
 |[[http://cdn-subins.hp.af.cm/images/logo.png]]|[[http://fd-subins.hp.af.cm][Subins Friendshood]]|Post to Facebook and Twitter @ one place.|
 |[[http://busyconf.com/images/busyconf-stroked.png]]|[[http://busyconf.com][BusyConf]]|Making great conferences even better|
 |[[http://www.wavestack.com/content/img/ws-icon-big-black.png]]|[[http://wavestack.com][Wavestack]]|The cloud for music collaboration|
