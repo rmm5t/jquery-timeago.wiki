@@ -13,7 +13,7 @@ $.timeago.settings.strings.year   = daysOnly;
 $.timeago.settings.strings.years  = daysOnly;
 
 $(document).ready(function() {
-  $("abbr.timeago").timeago();
+  $("time.timeago").timeago();
 }
 ```
 
