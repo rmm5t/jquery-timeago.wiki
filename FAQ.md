@@ -17,4 +17,4 @@ $(document).ready(function() {
 }
 ```
 
-The [Russian locale](https://github.com/rmm5t/jquery-timeago/blob/master/locales/jquery.timeago.ru.js) shows what's possible with more advanced custom locale functions.
+Aside: The [Russian locale](https://github.com/rmm5t/jquery-timeago/blob/master/locales/jquery.timeago.ru.js) shows what's possible with more advanced custom locale functions.
