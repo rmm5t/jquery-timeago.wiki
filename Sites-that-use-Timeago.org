@@ -56,3 +56,4 @@
 |no logo :C|[[http://connormcf.me][ConnorMcF.me]]|Shows how long ago the page was last updated|
 |[[http://www.blockcypher.com/assets/img/logo.svg]]|[[https://live.blockcypher.com][Block Explorer by Blockcypher]]|Powerful Bitcoin Block Explorer|
 |[[http://www.ppmbs.co.uk/assets/images/logo.png]]|[[https://www.ppmbs.co.uk][PPM Business Solutions]]|Marketing and Web Development Agency. Uses timeago for out own web site, and client sites|
+|[[http://newsoi.net/images/newsoi.png|[[http://newsoi.net][Analyzed news]]|Site reports aggregated news every hour. Time ago is used to tell when the site was last updated.]]
