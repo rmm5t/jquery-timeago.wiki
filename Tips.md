@@ -14,3 +14,7 @@ This is how I implement timeago in my JavaScript code:
     }
 
 This iterates through every element with the timeago class and checks if it has timeago activated. If it doesn't, it activates it. This check ensures that it is not activated multiple times on the same element, which can slow things down.
+
+Alternatively:
+
+    $('.timeago-new').timeago().removeClass('timeago-new')
