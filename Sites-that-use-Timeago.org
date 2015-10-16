@@ -1,4 +1,5 @@
 |Logo|Site|Description|
+|[[http://www.investagrams.com/Images/app_icon.png]]|[[http://www.investagrams.com][Investagrams]]|A financial social networking. All in one trading and investment tool for traders and investors.|
 |[[http://www.iushorizon.com/wp-content/uploads/2014/01/craigslist_01-300x225.png]]|[[http://craigslist.org/][Craigslist]]|Used on every ad page to show the age of each ad.|
 |[[http://www.connectsn.com/logo.png]]|[[https://www.connectsn.com][ConnectSN]]|A new social network.|
 |[[http://status.github.com/images/logo-good.png]]|[[http://status.github.com][Github Status]]|Status page for Github services.|
