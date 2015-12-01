@@ -27,7 +27,7 @@ Alternatively:
 
 # Switch between time ago and back
 
-Timeago is super neat when it comes to reading text, but sometimes you need to copy text block to an email and then not relative time is more appropriate.
+Timeago is super neat when it comes to reading text, but sometimes you need to copy text block to an email and then non-relative time is more appropriate.
 
 ```javascript
 $('abbr.timeago').timeago().click(function() {
