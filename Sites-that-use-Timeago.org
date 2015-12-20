@@ -57,3 +57,4 @@
 |[[http://www.ppmbs.co.uk/assets/images/logo.png]]|[[https://www.ppmbs.co.uk][PPM Business Solutions]]|Marketing and Web Development Agency. Uses timeago for out own web site, and client sites|
 |[[http://newsoi.net/images/newsoi.png]]|[[http://newsoi.net][Newsoi! Analyzed news]]|Site reports aggregated news every hour. Time ago is used to tell when the site was last updated.|
 |[[https://qoolife.com/assets/qoolife-xl.png]]|[[https://qoolife.com][Qoolife]]|Consult online with doctors and therapeutists.|
+|[[http://blindchat.in/images/logo.png]]|[[http://blindchat.in][BlindChat.In]]|An annonymous chat application|
