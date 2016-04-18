@@ -43,7 +43,8 @@
 |[[http://img90.imageshack.us/img90/3192/logolyv.png]]|[[http://www.alio.lt][Alio.lt]]|Nemokami skelbimai - alio.lt|
 | [[http://moeamine.com/images/Mohamed-Amine-Bouhouche.jpg]] | [[http://moeamine.com][MoeAmine]] | Personal website of Mohamed Amine Bouhouche. I use timeago in my category pages.|
 | [[http://auxotic.com/assets/Auxotic-Logo-Header.png]] | [[http://auxotic.com][AUxotic]] | Auxotic is an online car community with a twitter like feed of cars. We use timeago on the feed on the home page. |
-|[[http://www.infop7.org/views/static/images/logo32transp.png]]|[[http://infop7.org][IP7]]|Paris Diderot (France) CS students association|Image way too large - http://i.imgur.com/nlZN1Tf.jpg|[[http://elliottback.com/books/][Elliott Back]]|Collecting my goodreads book reviews, turning timestamps into human friendly.|
+|[[http://www.infop7.org/views/static/images/logo32transp.png]]|[[http://infop7.org][IP7]]|Paris Diderot (France) CS students association|
+|Image way too large - http://i.imgur.com/nlZN1Tf.jpg|[[http://elliottback.com/books/][Elliott Back]]|Collecting my goodreads book reviews, turning timestamps into human friendly.|
 |[[http://frontpage.tiddlyspace.com/bags/frontpage_public/tiddlers/shinyspace.png]]|[[http://tapas.tiddlyspace.com/][Tapas]]|A personal dashboard for TiddlySpace, showing recently created or modified content from users you follow and across the whole of TiddlySpace.|
 |[[https://s3.amazonaws.com/photos.angel.co/startups/i/190571-c40d593b0e22cb456a53dd86fd0122c2-medium_jpg.jpg]]|[[https://tenantify.com][Tenantify]]|Verify tenant employment and income at scale|
 |[[http://www.trainingblog.com/img/fb_logo4.png]]|[[https://www.trainingblog.com][Trainingblog.com]]|Get detailed insights on your trainings and share it with friends. Supports Powerlifting, Weightlifting, Crossfit, Cardio and Strongman.|
@@ -54,7 +55,6 @@
 |[[https://d109xy6iaid5jh.cloudfront.net/wp-content/uploads/grenadine-event-planner-hires2.png]]|[[http://events.grenadine.co][Grenadine Event Planner]]|A cloud-based system to help you plan complex events and conferences|
 |[[http://pre.infinicraft.net/images/logo.png]]|[[http://infinicraft.net][Infinicraft Minecraft Server Network]]|Used to calculate how much time has passed between a players last join.|
 |[[http://www.homeworkmarket.com/sites/all/themes/dmh_fusion/home.jpg]]|[[http://www.homeworkmarket.com][HomeworkMarket.com]]|Shows how much time ago questions were posted|
-|no logo :C|[[http://connormcf.me][ConnorMcF.me]]|Shows how long ago the page was last updated|
 |[[http://www.blockcypher.com/assets/img/logo.svg]]|[[https://live.blockcypher.com][Block Explorer by Blockcypher]]|Powerful Bitcoin Block Explorer|
 |[[http://www.ppmbs.co.uk/assets/images/logo.png]]|[[https://www.ppmbs.co.uk][PPM Business Solutions]]|Marketing and Web Development Agency. Uses timeago for out own web site, and client sites|
 |[[http://newsoi.net/images/newsoi.png]]|[[http://newsoi.net][Newsoi! Analyzed news]]|Site reports aggregated news every hour. Time ago is used to tell when the site was last updated.|
