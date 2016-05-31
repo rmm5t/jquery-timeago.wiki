@@ -1,5 +1,5 @@
 |Logo|Site|Description|
-|[[https://d1s5szje21xe6k.cloudfront.net/static/img/logo2x.png]]|[[https://homedeco.co.uk][HomeDeco]]|HomeDeco is a platform for home&living inspiration and shopping, we currently use timeago in our internal analytics screens and will be using it for our newsfeeds in the future. |
+|[[https://d1s5szje21xe6k.cloudfront.net/static/img/logo2x.png]]|[[https://homedeco.co.uk][HomeDeco]]|HomeDeco is a platform for home&living inspiration and shopping, we currently use Timeago in some of our internal analytics screens and will be using it for our newsfeeds in the future. |
 |[[https://rapping.reviews/wp-content/themes/videotube-child/img/logo-thumb-512.png]]|[[https://rapping.reviews][Rapping.Reviews]]|Rapping.Reviews automatically analyzes the reviews from Movies and TV Series and presents them in the form of a rap battle music video. Timeago was the last piece of the puzzle to make the website perform well with page caching. |
 |[[http://www.investagrams.com/Images/app_icon.png]]|[[http://www.investagrams.com][Investagrams]]|A financial social networking. All in one trading and investment tool for traders and investors.|
 |[[http://www.iushorizon.com/wp-content/uploads/2014/01/craigslist_01-300x225.png]]|[[http://craigslist.org/][Craigslist]]|Used on every ad page to show the age of each ad.|
