@@ -1,1 +1,0 @@
-SkyRooms.IO is a video conferencing platform that is FREE for individuals and groups. SkyRooms uses WebRTC and Node.JS technology for next generation conferencing.
