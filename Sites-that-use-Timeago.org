@@ -1,5 +1,5 @@
 |Logo|Site|Description|
-|[[https://filedir.com/apple-touch-icon-144x144.png]]|[[https://filedir.com/?utm_medium=github&utm_source=timeago][FileDir.com]]|Apps, Developers, Discounts, Lists, RSS.|
+|[[https://filedir.com/apple-touch-icon-144x144.png]]|[[https://filedir.com/?utm_medium=github&utm_source=timeago][FileDir.com]]|Apps, Developers, Discounts, Lists, RSS. We support all the major operating systems: Android, iOS, Windows Phone, macOS, Windows. All apps in one place!|
 |[[https://www.skyrooms.io/SkyRooms.jpg]]|[[https://www.SkyRooms.IO/?ref=github-timeago][SkyRooms.IO]]|Next generation video conferencing using WebRTC and Node.JS Technology. Free for users and groups, enterprise licensing.|
 |[[http://brainfans.com/img/bfpng.png]]|[[http://www.brainfans.com][BrainFans]]|BrainFans is website for people who like solving brain teasers. You can create your own brain teasers and earn points. Timeago is just great for our purpose. |
 |[[http://cedarfeed.com/img/logo-text-dark.svg]]|[[https://cedarfeed.com][CedarFeed]]|Cedarfeed is a real time news aggregation service which provides a map view for current happenings (currently in Lebanon). We use Timeago on all pages and news items |
