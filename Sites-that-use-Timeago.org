@@ -65,4 +65,4 @@
 |[[http://newsoi.net/images/newsoi.png]]|[[http://newsoi.net][Newsoi! Analyzed news]]|Site reports aggregated news every hour. Time ago is used to tell when the site was last updated.|
 |[[https://qoolife.com/assets/qoolife-xl.png]]|[[https://qoolife.com][Qoolife]]|Consult online with doctors and therapeutists.|
 |[[http://blindchat.in/images/logo.png]]|[[http://blindchat.in][BlindChat.In]]|An annonymous chat application|
-|[[https://d1uv06dgja6w1c.cloudfront.net/img/fm-logo-450.png]]|[[https://findmate.asia][Findmate.asia]]|Free Asian Dating Site. Timeago used for real-time chat to keep time current.|
+|[[https://d1uv06dgja6w1c.cloudfront.net/img/fm-logo-450.png]]|[[https://findmate.asia][Findmate.asia]]|Free Asian Dating Site. Timeago used for real-time chat to keep time current.||[[https://www.wrathofdungeons.net/assets/images/logo.png]]|[[https://wrathofdungeons.net][Wrath of Dungeons]]|Wrath of Dungeons Minecraft MMORPG Network - TimeAgo used for multiple purposes.|
