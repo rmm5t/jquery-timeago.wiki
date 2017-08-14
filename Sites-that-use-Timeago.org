@@ -1,5 +1,5 @@
 |Logo|Site|Description|
-|[[https://topuhit.github.io/TariqulWebFont/banner.png]]|[[https://topuhit.github.io/TariqulWebFont/][AppAgg.com]]|Tariqul Web Font for Bangla. A Bangla Web Font designed by Md. Tariqul Islam|
+|[[https://topuhit.github.io/TariqulWebFont/banner.png]]|[[https://topuhit.github.io/TariqulWebFont/][Tariqul Web Font]]|Tariqul Web Font for Bangla. A Bangla Web Font designed by Md. Tariqul Islam|
 |[[https://appagg.com/apple-touch-icon-144x144.png]]|[[https://appagg.com/?utm_medium=github&utm_source=timeago][AppAgg.com]]|Application Aggregator: Apps, Developers, Discounts, Lists, RSS. We support all the major operating systems: Android, iOS, Windows Phone, macOS, Windows.|
 |[[https://www.skyrooms.io/SkyRooms.jpg]]|[[https://www.SkyRooms.IO/?ref=github-timeago][SkyRooms.IO]]|Next generation video conferencing using WebRTC and Node.JS Technology. Free for users and groups, enterprise licensing.|
 |[[http://brainfans.com/img/bfpng.png]]|[[http://www.brainfans.com][BrainFans]]|BrainFans is website for people who like solving brain teasers. You can create your own brain teasers and earn points. Timeago is just great for our purpose. |
