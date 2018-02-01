@@ -71,3 +71,4 @@
 |[[https://www.wrathofdungeons.net/assets/images/logo.png]]|[[https://wrathofdungeons.net][Wrath of Dungeons]]|Wrath of Dungeons Minecraft MMORPG Network - TimeAgo used for multiple purposes.|
 |[[http://studygolang.com/static/img/logo-width.png]]|[[http://studygolang.com][Study Golang]]|Study Golang For Chinese people.|
 |[[https://image.ibb.co/gfMr7m/logo_landing_green.png]]|[[#][Twinzel.com]]|Twinzel is a new revolutionary social network made by travelers for better travel experience.|
+|[[https://aitopics.org/i2kweb/img/aaai-logo.jpg]]|[[https://aitopics.org][AITopics.org]]|AITopics is the Internet's largest collection of information about the research, the people, and the applications of Artificial Intelligence. Our mission is to educate and inspire through a wide variety of curated and organized resources gathered from news, conferences and publications.|
