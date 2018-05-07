@@ -1,5 +1,5 @@
 |Logo|Site|Description|
-|[[https://i.imgur.com/Ev8sjvv.png]]|[[https://skinsurveys.com][SkinSurveys.com]]|A site where users can complete surveys and receive skins for various online games.|
+|[[https://i.imgur.com/ZhSYq93.png]]|[[https://skinsurveys.com][SkinSurveys.com]]|A site where users can complete surveys and receive skins for various online games.|
 |[[https://mariomods.net/apple-touch-icon.png]]|[[https://mariomods.net][Mario Making Mods]]|A site made for ROM Hacking Super Mario Maker (both 3DS and WiiU) and talking about the PC clone Super Mario Remaker|
 |[[https://earthquakes.zone/images/earthquakeszone.png]]|[[https://earthquakes.zone][Earthquakes Zone]]|Earthquake locations and epicenters today and in the last few days|
 |[[https://topuhit.github.io/TariqulWebFont/banner.png]]|[[https://topuhit.github.io/TariqulWebFont/][Tariqul Web Font]]|Tariqul Web Font for Bangla. A Bangla Web Font designed by Md. Tariqul Islam|
