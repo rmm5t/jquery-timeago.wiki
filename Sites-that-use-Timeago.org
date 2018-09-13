@@ -1,5 +1,5 @@
 |Logo|Site|Description|
-|[[https://gain.gg/public/img/logoLight.svg]]|[[https://gain.gg][gain.gg]]|A site where users can complete surveys and receive rewards for various online currencies.|
+|[[https://gain.gg/public/img/logoDark.svg]]|[[https://gain.gg][gain.gg]]|A site where users can complete surveys and receive rewards for various online currencies.|
 |[[https://mariomods.net/apple-touch-icon.png]]|[[https://mariomods.net][Mario Making Mods]]|A site made for ROM Hacking Super Mario Maker (both 3DS and WiiU) and talking about the PC clone Super Mario Remaker|
 |[[https://earthquakes.zone/images/earthquakeszone.png]]|[[https://earthquakes.zone][Earthquakes Zone]]|Earthquake locations and epicenters today and in the last few days|
 |[[https://topuhit.github.io/TariqulWebFont/banner.png]]|[[https://topuhit.github.io/TariqulWebFont/][Tariqul Web Font]]|Tariqul Web Font for Bangla. A Bangla Web Font designed by Md. Tariqul Islam|
